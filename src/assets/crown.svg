@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="100%" height="100%" version="1.0" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 706.66 366.28"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil1 {fill:#D6A843}
+    .fil4 {fill:url(#id0)}
+    .fil2 {fill:url(#id1)}
+    .fil5 {fill:url(#id2)}
+    .fil3 {fill:url(#id3)}
+    .fil0 {fill:url(#id4)}
+   ]]>
+  </style>
+  <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="13.84" y1="-277.79" x2="13.84" y2="466.23">
+   <stop offset="0" style="stop-opacity:1; stop-color:#ECC04E"/>
+   <stop offset="0.141176" style="stop-opacity:1; stop-color:#B47A28"/>
+   <stop offset="0.219608" style="stop-opacity:1; stop-color:#D8B65D"/>
+   <stop offset="0.4" style="stop-opacity:1; stop-color:#FDF392"/>
+   <stop offset="0.541176" style="stop-opacity:1; stop-color:#ECC04E"/>
+   <stop offset="0.654902" style="stop-opacity:1; stop-color:#BF8E3B"/>
+   <stop offset="0.8" style="stop-opacity:1; stop-color:#915C27"/>
+   <stop offset="0.952941" style="stop-opacity:1; stop-color:#C6A65A"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#FCF08D"/>
+  </linearGradient>
+  <linearGradient id="id1" gradientUnits="userSpaceOnUse" xlink:href="#id0" x1="180.6" y1="-277.66" x2="180.6" y2="466.14">
+  </linearGradient>
+  <linearGradient id="id2" gradientUnits="userSpaceOnUse" xlink:href="#id0" x1="690.83" y1="-277.8" x2="690.83" y2="466.23">
+  </linearGradient>
+  <linearGradient id="id3" gradientUnits="userSpaceOnUse" xlink:href="#id0" x1="524.29" y1="-277.74" x2="524.29" y2="466.19">
+  </linearGradient>
+  <linearGradient id="id4" gradientUnits="userSpaceOnUse" xlink:href="#id0" x1="396.88" y1="4.48" x2="396.88" y2="357.87">
+  </linearGradient>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <path class="fil0" d="M567.87 338.68l-18.77 -18.77 18.77 -18.78 18.77 18.78 -18.77 18.77zm-85.79 0l-18.77 -18.77 18.77 -18.78 18.77 18.78 -18.77 18.77zm-85.8 0l-18.77 -18.77 18.77 -18.78 18.78 18.78 -18.78 18.77zm-75.65 -146.24l32.66 -73.22 32.85 73.22 -32.85 73.03 -32.66 -73.03zm-10.14 146.24l-18.78 -18.77 18.78 -18.78 18.77 18.78 -18.77 18.77zm-85.98 0l-18.77 -18.77 18.77 -18.78 18.77 18.78 -18.77 18.77zm-85.79 0l-18.78 -18.77 18.78 -18.78 18.77 18.78 -18.77 18.77zm542.74 -181.16c-17.84,23.28 -58.77,70.4 -97.44,70.4 -39.24,0 -54.07,-43.55 -58.95,-63.45 -1.31,-6.01 -1.88,-9.77 -1.88,-9.77 0,0 -2.25,2.82 -6.38,6.95 -11.45,11.08 -37.74,30.41 -69.46,16.15 -42.24,-19.15 -75.29,-100.63 -88.61,-138.37 -4.32,-11.82 -6.57,-19.33 -6.57,-19.33 0,0 -2.26,7.51 -6.57,19.33 -13.52,37.74 -46.94,119.59 -89.18,138.55 -29.66,13.52 -54.44,-2.62 -67.02,-14.26 0,0.18 0,0.18 -0.19,0 -5.62,-4.88 -8.63,-8.83 -8.63,-8.83 0,0 -0.75,5.07 -2.44,12.39 0,0 0,0 -0.19,0 -5.26,20.84 -20.65,60.83 -58.01,60.83 -39.05,0 -80.54,-48.06 -98,-70.97 -4.88,-6.38 -7.88,-10.7 -8.63,-11.82l5.26 13.52 81.47 207.44 503.88 -0.38 81.1 -206.5 5.63 -14.46c-0.75,1.13 -3.94,5.82 -9.19,12.58z"/>
+  <path class="fil1" d="M372.55 20.29c0,11.2 -9.08,20.29 -20.28,20.29 -11.21,0 -20.29,-9.09 -20.29,-20.29 0,-11.2 9.08,-20.29 20.29,-20.29 11.2,0 20.28,9.09 20.28,20.29z"/>
+  <path class="fil2" d="M193.14 154.94c0,6.93 -5.62,12.54 -12.54,12.54 -6.92,0 -12.53,-5.61 -12.53,-12.54 0,-6.92 5.61,-12.53 12.53,-12.53 6.92,0 12.54,5.61 12.54,12.53z"/>
+  <path class="fil3" d="M535.84 152.97c0,6.37 -5.18,11.54 -11.55,11.54 -6.37,0 -11.54,-5.17 -11.54,-11.54 0,-6.38 5.17,-11.55 11.54,-11.55 6.37,0 11.55,5.17 11.55,11.55z"/>
+  <path class="fil4" d="M27.71 145.96c0,7.65 -6.21,13.85 -13.86,13.85 -7.65,0 -13.85,-6.2 -13.85,-13.85 0,-7.65 6.2,-13.85 13.85,-13.85 7.65,0 13.86,6.2 13.86,13.85z"/>
+  <path class="fil5" d="M706.66 144.72c0,8.74 -7.09,15.83 -15.83,15.83 -8.74,0 -15.84,-7.09 -15.84,-15.83 0,-8.75 7.1,-15.83 15.84,-15.83 8.74,0 15.83,7.08 15.83,15.83z"/>
+ </g>
+</svg>

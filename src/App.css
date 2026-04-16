@@ -1,0 +1,238 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Nunito Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* APP CONTAINER */
+.App {
+  display: flex;
+  justify-content: center;
+  max-width: 1400px;
+  margin: auto;
+  /* padding: 20px; */
+  min-height: 100vh;
+}
+
+/* MAIN CONTENT (GLASS EFFECT) */
+.main-content {
+  width: 100%;
+  /* border-radius: 20px; */
+  padding: 25px;
+
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.6s ease;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= LOADING ================= */
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.85);
+  /* backdrop-filter: blur(6px); */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.loading-spinner {
+  background: white;
+  padding: 30px 50px;
+  border-radius: 18px;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.loading-spinner i {
+  font-size: 40px;
+  color: #667eea;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+.loading-spinner span {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* ================= FLOATING BUTTON ================= */
+.floating-login-btn,
+.floating-profile-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 1000;
+}
+
+/* LOGIN BUTTON */
+.floating-login-btn {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  transition: all 0.3s ease;
+}
+
+.floating-login-btn:hover {
+  transform: translateY(-5px) scale(1.05);
+}
+
+/* PROFILE BUTTON */
+.floating-profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 8px 18px;
+  border-radius: 50px;
+
+  background: rgba(255,255,255,0.85);
+  /* backdrop-filter: blur(10px); */
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+/* PROFILE IMAGE */
+.profile-preview {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.profile-preview:hover {
+  transform: scale(1.1);
+}
+
+.profile-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ONLINE DOT */
+.profile-status {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 12px;
+  height: 12px;
+  background: #22c55e;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+/* QUICK STATS */
+.quick-stats {
+  display: flex;
+  gap: 15px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat span {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.stat small {
+  font-size: 11px;
+  color: #777;
+}
+
+/* ================= TOAST ================= */
+.toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+.toast {
+  background: white;
+  border-radius: 12px;
+  padding: 14px 20px;
+  margin-bottom: 10px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.toast.success { border-left: 4px solid #22c55e; }
+.toast.error { border-left: 4px solid #ef4444; }
+.toast.info { border-left: 4px solid #3b82f6; }
+.toast.warning { border-left: 4px solid #f59e0b; }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+  .main-content {
+    padding: 15px;
+    /* border-radius: 15px; */
+  }
+
+  .floating-login-btn span {
+    display: none;
+  }
+
+  .quick-stats {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .floating-login-btn {
+    padding: 12px;
+    border-radius: 50%;
+  }
+}

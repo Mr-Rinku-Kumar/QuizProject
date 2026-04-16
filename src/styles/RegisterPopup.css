@@ -1,0 +1,265 @@
+/* Overlay */
+.resister-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 999;
+}
+
+/* Popup */
+.resister-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 420px;
+  max-width: 95%;
+
+  max-height: 90vh;
+  overflow-y: auto;
+
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+
+  z-index: 1000;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  animation: popupFade 0.3s ease;
+}
+
+/* Smooth Scroll */
+.resister-popup::-webkit-scrollbar {
+  width: 6px;
+}
+
+.resister-popup::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+@keyframes popupFade {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -60%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Header */
+.resister-popup-header {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.resister-popup-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+/* Close Button */
+.resister-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: none;
+  background: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Form */
+.resister-register-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.resister-form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Inputs */
+.resister-form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.resister-form-group input:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+/* Error input */
+.resister-error {
+  border-color: red !important;
+}
+
+/* Error text */
+.resister-error-text {
+  color: red;
+  font-size: 12px;
+}
+
+/* Success text */
+.resister-success-text {
+  color: green;
+  font-size: 12px;
+}
+
+/* Password wrapper */
+.resister-password-input-wrapper {
+  position: relative;
+}
+
+.resister-password-toggle {
+  position: absolute;
+  right: 8px;
+  top: 7px;
+  border: none;
+  background: none;
+  font-size: 12px;
+  cursor: pointer;
+  color: #4f46e5;
+}
+
+/* Password Strength */
+.resister-password-strength {
+  margin-top: 8px;
+}
+
+.resister-strength-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.resister-strength-bar {
+  height: 6px;
+  background: #eee;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+
+.resister-strength-progress {
+  height: 6px;
+  border-radius: 4px;
+  transition: width 0.3s;
+}
+
+/* Strength Colors */
+.resister-weak {
+  background: #ef4444;
+  color: #ef4444;
+}
+
+.resister-fair {
+  background: #f59e0b;
+  color: #f59e0b;
+}
+
+.resister-good {
+  background: #3b82f6;
+  color: #3b82f6;
+}
+
+.resister-strong {
+  background: #22c55e;
+  color: #22c55e;
+}
+
+.resister-very-strong {
+  background: #16a34a;
+  color: #16a34a;
+}
+
+/* Button */
+.resister-btn-register {
+  margin-top: 10px;
+  padding: 11px;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  border: none;
+  color: white;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.resister-btn-register:hover {
+  background: #4338ca;
+}
+
+/* Divider */
+.resister-divider {
+  text-align: center;
+  margin: 15px 0;
+  font-size: 13px;
+  color: #888;
+}
+
+/* Switch login */
+.resister-switch-link {
+  text-align: center;
+  font-size: 14px;
+}
+
+.resister-switch-btn {
+  border: none;
+  background: none;
+  color: #4f46e5;
+  cursor: pointer;
+  margin-left: 5px;
+  font-weight: 600;
+}
+
+/* Success Message */
+.resister-success-message {
+  background: #dcfce7;
+  color: #166534;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Error Message */
+.resister-error-message {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.resister-error-close {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .resister-popup {
+    width: 95%;
+    padding: 20px;
+    max-height: 92vh;
+  }
+}

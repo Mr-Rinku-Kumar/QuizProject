@@ -1,0 +1,208 @@
+.thanks-wrapper {
+  min-height: 100vh;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 30px;
+  /* background: linear-gradient(180deg, #c7d6df, #e9dfb6); */
+  background: linear-gradient(0deg, #d0eeff, #fffbcc, #d0eeff);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Title */
+.thanks-title {
+  color: #ff5722;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Score Section */
+.thanks-score {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.check-icon {
+  color: #22c55e;
+  font-size: 22px;
+}
+
+.percent {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.correct-text {
+  font-size: 16px;
+}
+
+/* Cards Container */
+.points-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.primary-btn{
+  padding: 1rem;
+  background-color: #ff7a45;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Cards */
+.points-card {
+  width: 180px;
+  padding: 22px;
+  border-radius: 30px 0px;
+  color: white;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.points-card.today {
+  background: linear-gradient(135deg, #ff7a45, #ff6a00);
+}
+
+.points-card.week {
+  background: linear-gradient(135deg, #c850c0, #8e2de2);
+}
+
+.points-card p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.points-card h3 {
+  margin-top: 8px;
+  font-size: 24px;
+}
+
+/* Medal Icon */
+.medal-icon {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffd166;
+  padding: 7px;
+  border-radius: 50%;
+  font-size: 18px;
+  color: #ff6a00;
+}
+
+.medal-icon.purple {
+  color: #8e2de2;
+}
+
+/* Points Table */
+.points-table {
+  width: 100%;
+  max-width: 700px;
+  margin: auto;
+  background: #f4f1de;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.points-table h3 {
+  margin-bottom: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Table Row */
+.table-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 8px;
+  border-bottom: 1px solid #ddd;
+  font-size: 13px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.table-row.total {
+  background: #ecd5ac;
+  font-weight: 600;
+}
+
+.table-score {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.small-check {
+  color: #22c55e;
+}
+
+.points-cell {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.medal-small {
+  color: #ff6a00;
+}
+
+/* ------------------------------
+   🔥 MOBILE RESPONSIVE PART
+--------------------------------*/
+@media (max-width: 768px) {
+
+  .thanks-title {
+    font-size: 18px;
+  }
+
+  .percent {
+    font-size: 18px;
+  }
+
+  .correct-text {
+    font-size: 14px;
+  }
+
+  /* Stack cards vertically */
+  .points-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .points-card {
+    width: 85%;
+    max-width: 320px;
+  }
+
+  /* Table becomes stacked */
+  .table-row {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    padding: 12px 10px;
+  }
+
+  .table-score {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .points-cell {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}

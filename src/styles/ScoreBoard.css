@@ -1,0 +1,523 @@
+/* ================= BASE STYLES ================= */
+* {
+  box-sizing: border-box;
+}
+
+/* ================= WRAPPER ================= */
+.scoreb-wrapper {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  border-radius: 20px;
+  padding: clamp(12px, 4vw, 20px);
+  background: linear-gradient(0deg, #d0eeff, #fffbcc, #d0eeff);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= TITLE ================= */
+.scoreb-title {
+  text-align: center;
+  font-size: clamp(18px, 5vw, 24px);
+  font-weight: 700;
+  margin: clamp(10px, 3vw, 20px) 0;
+  color: #333;
+  line-height: 1.3;
+}
+
+/* ================= HEADER ================= */
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* ================= POINTS ================= */
+.points-display {
+  display: flex;
+  align-items: center;
+  gap: clamp(5px, 2vw, 10px);
+  padding: clamp(10px, 3vw, 12px) clamp(15px, 4vw, 20px);
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 10px 30px rgba(79, 70, 229, 0.4);
+  width: fit-content;
+}
+
+.points-value {
+  font-size: clamp(16px, 4vw, 20px);
+  font-weight: 700;
+}
+
+.points-label {
+  font-size: clamp(10px, 2.5vw, 12px);
+  opacity: 0.8;
+}
+
+/* ================= DROPDOWNS ================= */
+.scoreb-dropdowns {
+  display: flex;
+  gap: clamp(8px, 2vw, 12px);
+  justify-content: center;
+  margin: clamp(15px, 4vw, 20px) 0;
+  flex-wrap: wrap;
+}
+
+.scoreb-dropdown {
+  padding: clamp(8px, 2vw, 10px) clamp(12px, 3vw, 14px);
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.8);
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  font-size: clamp(14px, 3.5vw, 16px);
+  min-width: 140px;
+}
+
+.scoreb-dropdown:hover {
+  transform: translateY(-2px);
+}
+
+/* ================= CHART CONTROLS ================= */
+.scoreb-chart-controls {
+  text-align: center;
+  margin-bottom: clamp(10px, 3vw, 15px);
+}
+
+.chart-toggle-btn {
+  padding: clamp(6px, 2vw, 8px) clamp(14px, 4vw, 18px);
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: #e5e7eb;
+  font-weight: 600;
+  font-size: clamp(14px, 3.5vw, 16px);
+  transition: all 0.3s ease;
+}
+
+.chart-toggle-btn.active,
+.chart-toggle-btn:hover {
+  background: #4f46e5;
+  color: white;
+}
+
+/* ================= MAIN LAYOUT ================= */
+.scoreb-row {
+  display: flex;
+  gap: clamp(15px, 3vw, 20px);
+  margin-top: clamp(15px, 4vw, 20px);
+  flex-wrap: wrap;
+}
+
+/* ================= CHART ================= */
+.scoreb-chart {
+  flex: 2;
+  min-width: 280px;
+  min-height: 280px;
+  height: auto;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 20px;
+  padding: clamp(8px, 2vw, 10px);
+  box-shadow: inset 0 5px 15px rgba(0, 0, 0, 0.05);
+  aspect-ratio: 1 / 1;
+  max-height: 500px;
+}
+
+/* ================= LIST ================= */
+.scoreb-list {
+  flex: 1;
+  min-width: 250px;
+  max-height: 500px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 2vw, 12px);
+  padding-right: 5px;
+}
+
+/* Scrollbar styling */
+.scoreb-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scoreb-list::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+}
+
+.scoreb-list::-webkit-scrollbar-thumb {
+  background: rgba(79, 70, 229, 0.5);
+  border-radius: 10px;
+}
+
+.scoreb-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(79, 70, 229, 0.8);
+}
+
+/* ================= LIST ITEM ================= */
+.scoreb-performance-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: clamp(10px, 2.5vw, 14px);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  gap: 10px;
+}
+
+.scoreb-performance-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.scoreb-performance-item.active {
+  border: 2px solid #4f46e5;
+  background: rgba(79, 70, 229, 0.1);
+}
+
+/* ================= INFO ================= */
+.scoreb-performance-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.scoreb-date {
+  font-weight: 700;
+  color: #333;
+  font-size: clamp(14px, 3.5vw, 16px);
+}
+
+.scoreb-status {
+  display: flex;
+  gap: clamp(5px, 1.5vw, 10px);
+  font-size: clamp(10px, 2.5vw, 12px);
+  color: #666;
+  flex-wrap: wrap;
+}
+
+.small-check {
+  color: #22c55e;
+}
+
+/* ================= POINTS ================= */
+.scoreb-points {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  /* min-width: fit-content; */
+}
+
+.medal-small {
+  color: gold;
+  font-size: clamp(14px, 3.5vw, 16px);
+}
+
+/* ================= TOOLTIP ================= */
+.scoreb-tooltip {
+  background: white;
+  padding: clamp(10px, 3vw, 15px);
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  min-width: min(200px, 80vw);
+  max-width: 250px;
+}
+
+.tooltip-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.tooltip-title {
+  font-weight: 700;
+  font-size: clamp(13px, 3vw, 14px);
+}
+
+.tooltip-percentage {
+  color: #4f46e5;
+  font-weight: 600;
+  font-size: clamp(13px, 3vw, 14px);
+}
+
+.tooltip-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: clamp(11px, 2.5vw, 13px);
+  margin: 4px 0;
+  gap: 10px;
+}
+
+/* progress bar */
+.progress-bar {
+  margin-top: 8px;
+  height: 6px;
+  background: #eee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4f46e5, #22c55e);
+}
+
+/* ================= STATES ================= */
+.scoreb-loading,
+.scoreb-error,
+.scoreb-no-data,
+.scoreb-login-required {
+  text-align: center;
+  padding: clamp(30px, 8vw, 40px) clamp(15px, 4vw, 20px);
+  font-size: clamp(14px, 3.5vw, 16px);
+}
+
+.loader {
+  width: clamp(30px, 8vw, 40px);
+  height: clamp(30px, 8vw, 40px);
+  border: 4px solid #ddd;
+  border-top: 4px solid #4f46e5;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 15px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.btn-retry,
+.btn-take-quiz {
+  margin-top: 15px;
+  padding: clamp(8px, 2.5vw, 10px) clamp(16px, 4vw, 20px);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #4f46e5;
+  color: white;
+  font-weight: 600;
+  font-size: clamp(14px, 3.5vw, 16px);
+  transition: 0.3s;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn-retry:hover,
+.btn-take-quiz:hover {
+  transform: scale(1.05);
+}
+
+/* ================= PIE LABEL ================= */
+.pie-active-label {
+  font-size: clamp(12px, 3vw, 14px);
+  font-weight: 700;
+}
+
+.pie-active-value {
+  font-size: clamp(14px, 3.5vw, 16px);
+  font-weight: 700;
+}
+
+.pie-active-percent {
+  font-size: clamp(10px, 2.5vw, 12px);
+}
+
+/* ================= RESPONSIVE BREAKPOINTS ================= */
+
+/* Tablet (768px and below) */
+@media (max-width: 768px) {
+  .scoreb-row {
+    flex-direction: column;
+  }
+
+  .scoreb-chart {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    min-height: 250px;
+  }
+
+  .scoreb-list {
+    max-height: 350px;
+    width: 100%;
+  }
+
+  .quiz-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .points-display {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .scoreb-dropdowns {
+    width: 100%;
+  }
+
+  .scoreb-dropdown {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+/* Mobile Large (480px and below) */
+@media (max-width: 480px) {
+  .scoreb-wrapper {
+    padding: 10px;
+    border-radius: 15px;
+  }
+
+  .scoreb-dropdowns {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .scoreb-dropdown {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  .scoreb-performance-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .scoreb-points {
+    align-self: flex-end;
+  }
+
+  .scoreb-chart {
+    min-height: 220px;
+  }
+
+  .scoreb-title {
+    margin: 10px 0;
+  }
+
+  .scoreb-list {
+    max-height: 280px;
+  }
+
+  .tooltip-row {
+    flex-direction: column;
+    gap: 2px;
+  }
+}
+
+/* Mobile Small (360px and below) */
+@media (max-width: 360px) {
+  .scoreb-chart {
+    min-height: 180px;
+  }
+
+  .scoreb-status {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .scoreb-performance-item {
+    padding: 10px;
+  }
+
+  .points-display {
+    padding: 8px 12px;
+  }
+
+  .btn-retry,
+  .btn-take-quiz {
+    width: 100%;
+  }
+}
+
+/* Landscape mode for mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  .scoreb-wrapper {
+    padding: 10px;
+  }
+
+  .scoreb-row {
+    flex-direction: row;
+  }
+
+  .scoreb-chart {
+    min-height: 180px;
+    aspect-ratio: auto;
+    height: 180px;
+  }
+
+  .scoreb-list {
+    max-height: 200px;
+  }
+
+  .scoreb-title {
+    margin: 5px 0;
+  }
+}
+
+/* Tablet Landscape and Small Desktop (1024px and below) */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .scoreb-chart {
+    min-height: 300px;
+  }
+  .ResponsiveContainer{
+    margin-top: 5rem;
+  }
+
+  .scoreb-list {
+    max-height: 450px;
+  }
+}
+
+/* High-resolution screens */
+@media (min-width: 1400px) {
+  .scoreb-wrapper {
+    font-size: 18px;
+  }
+
+  .scoreb-chart {
+    min-height: 400px;
+  }
+
+  .scoreb-list {
+    max-height: 600px;
+  }
+}
+
+/* Print styles */
+@media print {
+  .scoreb-wrapper {
+    box-shadow: none;
+    background: white;
+  }
+
+  .scoreb-dropdowns,
+  .scoreb-chart-controls,
+  .btn-retry,
+  .btn-take-quiz {
+    display: none;
+  }
+}
+
+/* Accessibility - Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

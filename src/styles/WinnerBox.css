@@ -1,0 +1,97 @@
+.winner-container {
+  width: 360px;
+  margin: 60px auto;
+  /* background: linear-gradient(180deg, #d9dec5 0%, #b8ceda 100%); */
+  border-radius: 28px;
+  padding: 70px 30px 35px;
+  border: 2px solid #1b2f9b;
+  text-align: center;
+  position: relative;
+}
+
+/* Top Floating Label */
+.winner-label {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0c2a8d;
+  color: white;
+  padding: 8px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Avatar Section */
+.winner-avatar-wrapper {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.winner-avatar {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Crown perfectly centered above avatar */
+.winner-crown {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+}
+
+/* Name */
+.winner-name {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 10px;
+  color: #000;
+}
+
+/* Location */
+.winner-location {
+  font-size: 14px;
+  color: #222;
+  margin-top: 5px;
+}
+
+/* Points Pill */
+.winner-points {
+  margin-top: 20px;
+  background: #f47b4f;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .winner-container {
+    width: 90%;
+    padding: 65px 20px 30px;
+  }
+
+  .winner-avatar {
+    width: 95px;
+    height: 95px;
+  }
+
+  .winner-crown {
+    width: 45px;
+    top: -20px;
+  }
+}

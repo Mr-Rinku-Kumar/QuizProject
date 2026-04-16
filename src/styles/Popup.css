@@ -1,0 +1,132 @@
+/* Popup.css */
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  z-index: 1001;
+  min-width: 300px;
+  max-width: 400px;
+  width: 90%;
+}
+
+.popup .close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  color: #666;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.pop-text_head {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.pop-text {
+  margin-bottom: 15px;
+}
+
+.pop-text label {
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+  font-weight: 500;
+}
+
+.pop-text input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.pop-text input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.pop-text button {
+  width: 100%;
+  padding: 12px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.pop-text button:hover:not(:disabled) {
+  background: #2980b9;
+}
+
+.pop-text button:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+}
+
+.forgot-pass {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.forgot-pass a {
+  color: #3498db;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.new-user-text {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.new-user-text a {
+  color: #2c3e50;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.error-message {
+  background: #ffecec;
+  color: #d63031;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Thanks popup specific */
+.thanks-pop .pop_head {
+  font-size: 22px;
+  font-weight: 600;
+  color: #27ae60;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.thanks-pop .score {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.thanks-pop > div:last-child {
+  text-align: center;
+  color: #666;
+}
